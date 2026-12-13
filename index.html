@@ -21,9 +21,9 @@
   section{padding:44px 0;border-bottom:1px solid var(--line)}
   h2{font-size:22px;margin-bottom:18px;color:var(--accent2)}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column}
   .card h3{font-size:17px;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:14px}
+  .card p{color:var(--muted);font-size:14px;margin-bottom:12px}
   .size{font-size:26px;color:var(--ink);font-weight:bold;margin:6px 0}
   dl{display:grid;grid-template-columns:130px 1fr;gap:8px 16px;color:var(--muted)}
   dt{color:var(--ink)}
@@ -32,7 +32,7 @@
   th{color:var(--accent2)}
   code{background:var(--panel2);padding:2px 7px;border-radius:5px;font-size:13px;color:var(--accent)}
   .note{background:rgba(255,207,107,.08);border-left:3px solid var(--warn);padding:14px 18px;border-radius:6px;color:var(--muted);font-size:14px;margin-top:16px}
-  .dl{display:inline-block;background:var(--accent);color:#06101f;font-weight:bold;text-decoration:none;padding:11px 22px;border-radius:8px;margin-top:12px}
+  .dl{display:inline-block;background:var(--accent);color:#06101f;font-weight:bold;text-decoration:none;padding:11px 22px;border-radius:8px;margin-top:auto;align-self:flex-start}
   .dl.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
   .cross{display:inline-block;margin-top:20px;color:var(--accent2);text-decoration:none;font-size:14px;border:1px solid var(--accent2);border-radius:20px;padding:6px 16px;transition:background .2s}
   .cross:hover{background:rgba(124,224,192,.12)}
